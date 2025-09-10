@@ -1,8 +1,8 @@
 # Variaveis e tipos
 
-nome = 'Davi'
-idade = 20
-altura = 1.61
+nome = 'Luciano'
+idade = 31
+altura = 1.78
 trabalhando = True # False
 profissao = '' # criando variavel vazia
 peso = float() # criando variavel tipificada

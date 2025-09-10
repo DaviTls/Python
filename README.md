@@ -3,7 +3,7 @@
 Bem-vindo ao repositório da disciplina Lógica de Programação 5!
 Este espaço foi criado com o objetivo de ensinar, na prática, os fundamentos da análise exploratória de dados e a construção de modelos de machine learning com inteligência artificial. Aqui, teoria e código caminham juntos para formar uma base sólida em ciência de dados aplicada. Ideal para quem quer transformar lógica em soluções inteligentes.
 
-## Técnologias usadas.
+## Tecnologias usadas
 
 - [Visual studio code](https://code.visualstudio.com/)
 - [Git version 2.47.1](https://git-scm.com/downloads)
@@ -36,7 +36,7 @@ Este espaço foi criado com o objetivo de ensinar, na prática, os fundamentos d
     - [x] If, elif e else
     - [x] match case
 - [x] estruturas de repetição
-    - [x]or
-    - [x]hile
+    - [x] for
+    - [x] while
 - [x] listas
 - [x] dicionarios
